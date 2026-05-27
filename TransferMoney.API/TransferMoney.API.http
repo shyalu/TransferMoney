@@ -1,0 +1,6 @@
+@TransferMoney.API_HostAddress = http://localhost:5016
+
+GET {{TransferMoney.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

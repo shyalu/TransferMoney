@@ -1,0 +1,159 @@
+.background-image{
+    background-image: url(/assets/background.jpg);
+    background-size: cover;
+    background-position: center;
+    border-top-style: solid;
+    border-top-color: coral;
+    height: 100vh;
+}
+
+.card {
+    margin: 20px;
+    border: aliceblue;
+  }
+
+.card-header {
+    background-color: #047986;
+    color: white;
+  }
+
+  .card-body label {
+    font-weight: 600;
+  }
+
+  .card-body button {
+    float: right; /* Move the button to the right */
+    margin-top: 40px; /* Add some top margin for spacing */
+    padding: 10px 70px; /* Increase padding for larger size */
+    font-size: 16px; /* Increase font size */
+    background-color: #fd7e14; /* Change the background color */
+    color: #fff; /* Change the text color */
+    border: none; /* Remove button border */
+    border-radius: 5px; /* Add border radius for a rounded appearance */
+  }
+
+  .requiredfield{
+    color: red;
+    font-size: 12px;
+  }
+
+.amount-input {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.amount-input .icon {
+  position: absolute;
+  left: 10px; 
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.2em; 
+  color: #000; 
+}
+
+.amount-input input {
+  padding-left: 30px;
+}
+
+.table-container {
+  max-height: 400px; /* Adjust the height as needed */
+  overflow-y: auto;
+  overflow-x: hidden; 
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  padding: 8px;
+  text-align: left;
+  border: 1px solid #ddd;
+  font-weight: 400;
+}
+
+td, tr {
+  border-bottom: 1.5px solid silver;
+  height: 65px;
+}
+
+.clear-icon {
+  margin-left: 177px;
+  margin-top: -24px;
+  top: 50%;
+  right: 5px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #888888; 
+}
+
+.overlay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.preview {
+  background: #fff;
+  padding: 20px;
+}
+
+button {
+  background-color: #fd7e14;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.colorbar{
+  margin-left: -35px;
+}
+
+.form-group{
+  margin-bottom: 1rem;
+}
+
+input{
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 10px 0px;
+  border-bottom: 1px solid silver;
+  border-radius: 1px;
+  color: silver;
+}
+
+.date-show{
+  color: grey;
+  padding: 20px;
+}
+
+.amount-show{
+  font-weight: bold;
+  padding: 20px
+}
+
+.icon{
+  color: #92c7c9;
+}
+
+.header-text{
+  color: lavender;
+}
+
+.logo-image {
+  filter: grayscale(100%); 
+  max-width: 100%; 
+}

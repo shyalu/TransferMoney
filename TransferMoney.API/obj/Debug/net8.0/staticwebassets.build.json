@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "lABgGTSu8sPEY1KiEgNipU6qtYq2A16PDd8FRmVajrc=",
+  "Source": "TransferMoney.API",
+  "BasePath": "_content/TransferMoney.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
